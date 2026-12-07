@@ -11,6 +11,56 @@
 <body>
 <main>
   <div data-tabs></div>
+  <section class="ratio-section">
+    <h1 class="h1-title">이미지 비율 계산</h1>
+    <p class="desc">이미지의 가로·세로 px을 넣으면 비율과 CSS aspect-ratio 값을 계산해요.</p>
+
+    <div class="card">
+      <div class="opt-row">
+        <div class="form-field">
+          <div class="form-label">
+            <label for="ratioW">가로(width)</label>
+          </div>
+          <div class="form-group">
+            <div class="form-input">
+              <input type="number" id="ratioW" class="inp" min="1" step="1" value="720">
+              <div class="on-right">
+                <span class="txt">px</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="form-field">
+          <div class="form-label">
+            <label for="ratioH">세로(height)</label>
+          </div>
+          <div class="form-group">
+            <div class="form-input">
+              <input type="number" id="ratioH" class="inp" min="1" step="1" value="600">
+              <div class="on-right">
+                <span class="txt">px</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <table class="files calc">
+        <thead>
+          <tr>
+            <th>정수 비율</th>
+            <th>소수 비율</th>
+            <th>CSS</th>
+          </tr>
+        </thead>
+        <tbody id="ratioRows"></tbody>
+      </table>
+      <p class="calc-note">값을 누르면 복사돼요.</p>
+      <ul class="opt-note">
+        <li>소수 비율은 가로 ÷ 세로로 계산하고 소수점 1자리까지 보여줘요. 예) 1920 × 1080 → 1.8/1, 600 × 720 → 0.8/1</li>
+      </ul>
+    </div>
+  </section>
+
   <h1 class="h1-title">단위 변환</h1>
   <p class="desc">px·rem·vw 값을 서로 바꿔요. 값 하나를 바로 계산하거나, CSS를 붙여넣어 한꺼번에 바꿀 수 있어요.</p>
 

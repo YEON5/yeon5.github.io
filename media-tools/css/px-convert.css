@@ -39,6 +39,10 @@
 .range-item.is-on { background:var(--nav-active-bg); color:var(--nav-text-active); }
 .range-item.is-on span { color:var(--nav-text); }
 
+/* 이미지 비율 계산: 아래 단위 변환과 80px 간격 */
+.ratio-section { margin-bottom:80px; }
+.ratio-section .card { margin-bottom:0; }
+
 /* 빠른 계산 결과 */
 .calc { margin-top:20px; }
 .calc th, .calc td { white-space:nowrap; }

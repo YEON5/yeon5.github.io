@@ -27,6 +27,16 @@ function quick() {
   }).join('') : '';
 }
 
+/* 이미지 비율 계산: 가로·세로 px → 정수 비율, 소수 비율(가로 ÷ 세로), CSS */
+const gcd = (a, b) => b ? gcd(b, a % b) : a;
+function ratio() {
+  const w = Math.round(+$('ratioW').value), h = Math.round(+$('ratioH').value);
+  if (!(w > 0 && h > 0)) { $('ratioRows').innerHTML = ''; return; }
+  const g = gcd(w, h);
+  const cell = s => `<td><button type="button" class="copy-val" data-copy="${s}">${s}</button></td>`;
+  $('ratioRows').innerHTML = `<tr>${cell(`${w / g}/${h / g}`)}${cell(`${+(w / h).toFixed(1)}/1`)}${cell(`aspect-ratio: ${w / g} / ${h / g};`)}</tr>`;
+}
+
 /* CSS 일괄 변환 */
 // cap: px → vw일 때 이 화면 폭부터 크기를 고정 (min(vw, 그 폭에서의 px))
 function convertCss(text, from, to, w, skip, cap) {
@@ -113,6 +123,7 @@ function resp() {
 }
 
 function update() {
+  ratio();
   quick();
   batch();
   resp();
@@ -129,7 +140,9 @@ async function copy(text, btn, label) {
 // 기준 폰트 크기: 빠른 계산과 CSS 일괄 변환의 입력칸은 같은 값 (한쪽을 바꾸면 다른 쪽도 바뀜)
 ['base', 'baseB'].forEach((id, i, ids) => $(id).addEventListener('input', e => { $(ids[1 - i]).value = e.target.value; }));
 ['base', 'baseB', 'width', 'customW', 'qVal', 'qUnit', 'dir', 'skip', 'src'].forEach(id => $(id).addEventListener('input', update));
-$('qRows').onclick = e => {
+$('ratioW').addEventListener('input', ratio);
+$('ratioH').addEventListener('input', ratio);
+$('ratioRows').onclick = $('qRows').onclick = e => {
   const b = e.target.closest('.copy-val');
   if (b) copy(b.dataset.copy, b, b.dataset.copy);
 };
