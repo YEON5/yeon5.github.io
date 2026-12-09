@@ -1,0 +1,58 @@
+{
+  "id": "product",
+  "category": "상품 / 주문",
+  "items": [
+    {
+      "depth": ["상품 목록", "카테고리 필터", "카드형 상품 리스트"],
+      "link": "/pages/product/catalog-grid.html",
+      "owner": "사용자2",
+      "status": "완료",
+      "doneDate": "2026-11-29",
+      "modDate": "2026-12-04",
+      "memo": [
+        "2026-11-29 상품 썸네일 1:1 비율 고정 및 스켈레톤 상태 완료",
+        "2026-12-04 가격 숫자 tabular-nums 적용 및 할인율 배지 정렬 완료"
+      ]
+    },
+    {
+      "depth": ["상품 상세", "옵션 선택", "바텀시트 옵션 선택"],
+      "link": "/pages/product/detail-option-sheet.html",
+      "owner": "사용자2",
+      "status": "진행",
+      "memo": [
+        "2026-12-07 품절 옵션 비활성 상태 및 재입고 알림 버튼 마크업 진행중"
+      ]
+    },
+    {
+      "depth": ["장바구니", "담긴 상품", "결제 예정 금액 요약"],
+      "link": "/pages/order/shopping-cart.html",
+      "owner": "사용자4",
+      "status": "수정",
+      "doneDate": "2026-12-01",
+      "modDate": "2026-12-07",
+      "memo": [
+        "2026-12-01 장바구니 전체/부분 선택 체크박스 리스트 완료",
+        "2026-12-07 스티키 결제 요약 박스 z-index 헤더 겹침 수정"
+      ]
+    },
+    {
+      "depth": ["주문/결제", "배송지 입력", "우편번호 검색 팝업"],
+      "link": "/pages/order/checkout-address.html",
+      "owner": "사용자4",
+      "status": "대기",
+      "memo": [
+        "2026-12-03 결제수단 아코디언 스펙 확인 후 착수 예정"
+      ]
+    },
+    {
+      "depth": ["주문/결제", "결제 완료", "영수증 미리보기"],
+      "link": "/pages/order/payment-receipt.html",
+      "owner": "사용자1",
+      "status": "완료",
+      "doneDate": "2026-12-02",
+      "memo": [
+        "2026-12-02 인쇄(@media print) 전용 여백 스타일 포함"
+      ]
+    }
+  ]
+}

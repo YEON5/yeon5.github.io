@@ -1,0 +1,10 @@
+{
+  "_comment": "대메뉴(카테고리) 순서 정리 json 파일 입니다",
+  "files": [
+    { "file": "auth.json",        "_title": "인증" },
+    { "file": "dashboard.json",   "_title": "대시보드" },
+    { "file": "product.json",     "_title": "상품" },
+    { "file": "mypage.json",      "_title": "마이페이지" },
+    { "file": "cs.json",          "_title": "고객센터" }
+  ]
+}

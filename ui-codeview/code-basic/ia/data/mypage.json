@@ -1,0 +1,56 @@
+{
+  "id": "mypage",
+  "category": "마이페이지 / 회원·혜택 관리",
+  "items": [
+    {
+      "depth": ["마이페이지 메인"],
+      "link": "/pages/my/my-main.html",
+      "owner": "사용자3",
+      "status": "완료",
+      "doneDate": "2026-11-27",
+      "memo": []
+    },
+    {
+      "depth": ["주문 내역", "배송 조회", "배송 단계 타임라인"],
+      "link": "/pages/my/delivery-tracking.html",
+      "owner": "사용자1",
+      "status": "진행",
+      "memo": [
+        "2026-12-06 5단계 스텝바 모바일 줄바꿈 대응 작업 중"
+      ]
+    },
+    {
+      "depth": ["혜택 관리", "쿠폰함", "보유 쿠폰 목록"],
+      "link": "/pages/my/coupon-wallet.html",
+      "owner": "사용자2",
+      "status": "완료",
+      "doneDate": "2026-12-01",
+      "modDate": "2026-12-05",
+      "memo": [
+        "2026-12-01 쿠폰 카드 점선 절취선 SVG 처리 완료",
+        "2026-12-05 만료 임박 쿠폰 강조 배지 컬러 토큰으로 교체"
+      ]
+    },
+    {
+      "depth": ["혜택 관리", "포인트 내역", "적립/사용 기간 필터"],
+      "link": "/pages/my/point-history.html",
+      "owner": "사용자4",
+      "status": "대기",
+      "memo": [
+        "2026-12-04 기간 선택 캘린더 컴포넌트 연동 대기"
+      ]
+    },
+    {
+      "depth": ["내 정보", "회원 탈퇴", "탈퇴 사유 설문"],
+      "link": "/pages/my/account-withdraw.html",
+      "owner": "사용자3",
+      "status": "수정",
+      "doneDate": "2026-12-03",
+      "modDate": "2026-12-07",
+      "memo": [
+        "2026-12-03 탈퇴 사유 라디오 리스트 및 기타 입력 Textarea 완료",
+        "2026-12-07 주의사항 안내 박스 경고 아이콘 크기 조정 요청"
+      ]
+    }
+  ]
+}
